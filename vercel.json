@@ -1,0 +1,9 @@
+{
+  "installCommand": "npm ci --no-audit --no-fund --progress=false",
+  "buildCommand": "npm run build"
+}
+
+
+
+
+
